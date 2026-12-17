@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pattern Bench</title><link rel="stylesheet" href="./style.css"></head>
+<body><main><header><h1>Pattern Bench</h1><p>Inspect what makes a made-up password predictable.</p></header>
+<section class="input"><label for="sample">Practice text</label><p id="hint">Use a fictional sample. Never enter an account password.</p><input id="sample" type="password" maxlength="256" autocomplete="off" spellcheck="false" aria-describedby="hint"><div class="examples"><button data-sample="password123">Common base</button><button data-sample="pondpondpondpond">Repeated block</button><button data-sample="drift cobble lantern">Spaced phrase</button><button id="clear">Clear</button></div></section>
+<section class="readout" aria-live="polite"><div class="measure"><span id="length">0</span><span>characters</span></div><div><h2 id="verdict">Choose or type a sample</h2><ul id="signals"></ul></div></section>
+<footer>Local checks only · A small pattern list cannot establish that a password is secure or unique.</footer></main><script type="module" src="./app.mjs"></script></body></html>
