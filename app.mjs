@@ -23,3 +23,6 @@ for (const button of document.querySelectorAll('[data-sample]')) {
 }
 document.querySelector('#clear').onclick = () => replaceSample('');
 update();
+
+window.addEventListener('pagehide',()=>{sample.value='';update();});
+sample.addEventListener('keydown',event=>{if(event.key==='Escape')replaceSample('');});
